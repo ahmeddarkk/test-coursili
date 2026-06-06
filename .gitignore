@@ -1,0 +1,22 @@
+node_modules/
+
+# Local environment files can contain database URLs, JWT secrets, and OAuth keys.
+.env
+.env.*
+.env.local
+backend/.env
+backend/.env.*
+backend/.env.local
+frontend/.env
+frontend/.env.*
+frontend/.env.local
+!*.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# GitHub skills and configuration
+.github/skills/
+
+# Generated build output
+backend/dist/
+frontend/.next/
